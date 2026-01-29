@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quarteto Alfa | 40 anos servindo a Deus</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(to right, #0a2342, #1e3c72);
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #25d366;
+      color: #fff;
+      padding: 15px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 1.1rem;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #1ebe5d;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2.2rem;
+      color: #0a2342;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .historia p,
+    .missao p {
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .convite {
+      background-color: #fff;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 50px 20px;
+    }
+
+    footer {
+      background-color: #0a2342;
+      color: #fff;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <h1>Quarteto Alfa</h1>
+    <p>40 anos servindo a Deus através da música</p>
+    <a 
+      class="btn" 
+      href="https://wa.me/5511974043372?text=Olá! Gostaria de agendar um convite para o Quarteto Alfa."
+      target="_blank">
+      📲 Agendar pelo WhatsApp
+    </a>
+  </header>
+
+  <!-- HISTÓRIA -->
+  <section class="historia">
+    <h2>Nossa História</h2>
+    <p>
+      O <strong>Quarteto Alfa</strong> nasceu com um propósito claro: glorificar a Deus por meio do louvor.
+      Ao longo de <strong>40 anos de caminhada</strong>, o grupo tem servido igrejas, congressos e eventos
+      cristãos, levando mensagens de fé, esperança e amor.
+    </p>
+    <p>
+      Cada apresentação é marcada por compromisso com a Palavra, excelência musical
+      e um coração totalmente dedicado ao Reino de Deus.
+    </p>
+  </section>
+
+  <!-- MISSÃO -->
+  <section class="missao">
+    <h2>Missão e Propósito</h2>
+    <p>🎵 Levar o Evangelho através da música</p>
+    <p>❤️ Edificar vidas e famílias</p>
+    <p>🙏 Servir a Deus com fidelidade e excelência</p>
+  </section>
+
+  <!-- CONVITE -->
+  <section class="convite">
+    <h2>Convites & Agenda</h2>
+    <p>
+      Deseja levar o Quarteto Alfa para sua igreja ou evento?
+      Será uma alegria servir e louvar ao Senhor com vocês.
+    </p>
+    <br />
+    <a 
+      class="btn" 
+      href="https://wa.me/5511974043372?text=Olá! Gostaria de informações sobre a agenda do Quarteto Alfa."
+      target="_blank">
+      📲 Falar no WhatsApp
+    </a>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p><strong>Quarteto Alfa</strong></p>
+    <p>"Tudo o que tem fôlego louve ao Senhor." – Salmos 150</p>
+    <p>© 2026 – Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
